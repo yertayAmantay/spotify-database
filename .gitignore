@@ -1,0 +1,5 @@
+*.backup
+*.dump
+.env
+.pgpass
+exports/
